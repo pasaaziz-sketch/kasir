@@ -3,7 +3,11 @@
     {"collectionGroup": "transaksi", "queryScope": "COLLECTION", "fields": [
       {"fieldPath": "kasirId", "order": "ASCENDING"}, {"fieldPath": "waktu", "order": "DESCENDING"}]},
     {"collectionGroup": "pengeluaran", "queryScope": "COLLECTION", "fields": [
-      {"fieldPath": "olehId", "order": "ASCENDING"}, {"fieldPath": "waktu", "order": "DESCENDING"}]}
+      {"fieldPath": "olehId", "order": "ASCENDING"}, {"fieldPath": "waktu", "order": "DESCENDING"}]},
+    {"collectionGroup": "transaksi", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "cabangId", "order": "ASCENDING"}, {"fieldPath": "waktu", "order": "DESCENDING"}]},
+    {"collectionGroup": "pengeluaran", "queryScope": "COLLECTION", "fields": [
+      {"fieldPath": "cabangId", "order": "ASCENDING"}, {"fieldPath": "waktu", "order": "DESCENDING"}]}
   ],
   "fieldOverrides": []
 }
